@@ -715,7 +715,7 @@ const TodoList: React.FC = () => {
                   Delete task
                 </h3>
                 <p className="mt-1 text-sm text-slate-600 dark:text-muted/80">
-                  Are you sure you want to delete this task?
+                  Are u sure u wanna delete?
                 </p>
               </div>
             </div>

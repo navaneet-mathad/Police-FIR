@@ -88,7 +88,6 @@ async function request(url, options = {}) {
   if (!response.ok) throw new Error(`Google Sheets request failed: ${data.error?.message || response.statusText}`);
   return data;
 }
-
 async function ensureTab(sheetId, tab) {
   if (!String(sheetId || "").trim()) {
     throw new Error("Google Sheets ID is not configured.");
@@ -483,4 +482,6 @@ export async function updateEmployee(employeeId, changes) {
   );
   return updatedRow;
 }
+
+
 
